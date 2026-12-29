@@ -1,6 +1,6 @@
 10 REM ============================================
 20 REM  RETRO-API - EASTER EGG ITALIANO
-30 REM  GW-BASIC / Olivetti M24 (1983) e compatibili
+30 REM  GW-BASIC / Olivetti M24 (1984) e compatibili
 40 REM  Omaggio alla Olivetti Programma 101 (1965)
 50 REM ============================================
 60 KEY OFF: CLS
@@ -16,7 +16,7 @@
 160 PRINT "con cartoline magnetiche."
 170 PRINT
 180 FOR I = 1 TO 3000: NEXT I
-190 PRINT "IVREA, 1983 - OLIVETTI M24"
+190 PRINT "IVREA, 1984 - OLIVETTI M24"
 200 PRINT "Intel 8086, MS-DOS, GW-BASIC."
 210 PRINT
 220 FOR I = 1 TO 3000: NEXT I
